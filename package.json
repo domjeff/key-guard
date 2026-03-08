@@ -1,0 +1,17 @@
+{
+  "name": "key-guard",
+  "version": "1.0.0",
+  "description": "MCP server that keeps API keys off Claude's servers",
+  "main": "key-guard.js",
+  "bin": {
+    "key-guard": "./key-guard.js"
+  },
+  "scripts": {
+    "start": "node key-guard.js"
+  },
+  "keywords": ["mcp", "copilot", "api-keys", "security"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
